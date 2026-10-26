@@ -5,6 +5,8 @@ one at a time. Motion is interpolated every frame. Voices, when the
 wavs exist, play while that character is talking or sliding.
 """
 
+import utils.transport
+import utils.session
 import json
 import math
 import subprocess
